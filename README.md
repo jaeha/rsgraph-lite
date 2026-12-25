@@ -154,6 +154,13 @@ For Claude Desktop, add the following to `claude_desktop_config.json`:
 
 ## The Rust library
 
+The library is published on crates.io as [`rsgraph-lite`](https://crates.io/crates/rsgraph-lite). To add it to a project:
+
+- Run `cargo add rsgraph-lite` in the project folder, or
+- copy the line under **Install** on the crate's crates.io page into the `[dependencies]` section of your `Cargo.toml`.
+
+The crates.io page also lists the released versions and links to the API documentation on docs.rs. The package is named `rsgraph-lite`, but code imports it as `rsgraph`:
+
 ```toml
 [dependencies]
 rsgraph-lite = "1.0"      # used in code as `rsgraph`
