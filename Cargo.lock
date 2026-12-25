@@ -2961,13 +2961,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rsgraph"
-version = "1.0.0"
-dependencies = [
- "crc32fast",
-]
-
-[[package]]
 name = "rsgraph-app"
 version = "1.0.0"
 dependencies = [
@@ -2976,15 +2969,15 @@ dependencies = [
  "image",
  "muda",
  "rfd",
- "rsgraph",
+ "rsgraph-lite",
 ]
 
 [[package]]
 name = "rsgraph-capi"
 version = "1.0.0"
 dependencies = [
- "rsgraph",
  "rsgraph-json",
+ "rsgraph-lite",
  "serde_json",
 ]
 
@@ -2992,8 +2985,8 @@ dependencies = [
 name = "rsgraph-cli"
 version = "1.0.0"
 dependencies = [
- "rsgraph",
  "rsgraph-json",
+ "rsgraph-lite",
  "serde_json",
 ]
 
@@ -3001,16 +2994,23 @@ dependencies = [
 name = "rsgraph-json"
 version = "1.0.0"
 dependencies = [
- "rsgraph",
+ "rsgraph-lite",
  "serde_json",
+]
+
+[[package]]
+name = "rsgraph-lite"
+version = "1.0.0"
+dependencies = [
+ "crc32fast",
 ]
 
 [[package]]
 name = "rsgraph-mcp"
 version = "1.0.0"
 dependencies = [
- "rsgraph",
  "rsgraph-json",
+ "rsgraph-lite",
  "serde_json",
 ]
 

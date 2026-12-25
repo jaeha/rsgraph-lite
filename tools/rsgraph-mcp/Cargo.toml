@@ -5,8 +5,9 @@ version.workspace = true
 authors.workspace = true
 edition.workspace = true
 rust-version.workspace = true
+license.workspace = true
 
 [dependencies]
-rsgraph = { path = "../.." }
+rsgraph = { package = "rsgraph-lite", path = "../.." }
 rsgraph-json = { path = "../rsgraph-json" }
 serde_json = "1"
