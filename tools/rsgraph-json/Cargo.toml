@@ -1,0 +1,11 @@
+[package]
+name = "rsgraph-json"
+description = "JSON conversion for rsgraph values and query results"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rsgraph = { path = "../.." }
+serde_json = "1"

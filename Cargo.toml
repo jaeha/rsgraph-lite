@@ -1,0 +1,30 @@
+[package]
+name = "rsgraph"
+description = "Small, fast embedded property-graph database with a Cypher query language"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+crc32fast = "1.5"
+
+[workspace]
+resolver = "3"
+members = [".", "tools/rsgraph-capi", "tools/rsgraph-app", "tools/rsgraph-cli", "tools/rsgraph-mcp", "tools/rsgraph-json"]
+
+[workspace.package]
+version = "1.0.0"
+authors = ["Jaeha Lee"]
+edition = "2024"
+rust-version = "1.92"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+# Keep debug builds of the interface smooth.
+[profile.dev.package."*"]
+opt-level = 1

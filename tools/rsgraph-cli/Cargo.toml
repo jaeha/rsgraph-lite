@@ -1,0 +1,17 @@
+[package]
+name = "rsgraph-cli"
+description = "Command-line tool to create, fill and query rsgraph databases"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "rsgraph"
+path = "src/main.rs"
+doc = false
+
+[dependencies]
+rsgraph = { path = "../.." }
+rsgraph-json = { path = "../rsgraph-json" }
+serde_json = "1"

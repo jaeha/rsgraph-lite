@@ -1,0 +1,12 @@
+[package]
+name = "rsgraph-mcp"
+description = "MCP server for a rsgraph database: Cypher queries and schema"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rsgraph = { path = "../.." }
+rsgraph-json = { path = "../rsgraph-json" }
+serde_json = "1"
