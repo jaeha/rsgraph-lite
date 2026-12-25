@@ -4,7 +4,7 @@
 
 A small, fast **embedded graph database**: Neo4j's property-graph model and Cypher query language, deployed like SQLite. A database is one file, and there is no server process. Use it in five ways:
 
-- **Mac app**: browse and edit the graph visually.
+- **`rsgraph-app`**: browse and edit the graph visually.
 - **`rsgraph` command**: create a database, add nodes and relationships, import CSV or a JSON graph file, run Cypher.
 - **`rsgraph-mcp` MCP server**: lets AI clients query and change a database.
 - **Rust library**: `rsgraph::Database::open("app.gd")`.
@@ -156,7 +156,7 @@ For Claude Desktop, add the following to `claude_desktop_config.json`:
 
 ```toml
 [dependencies]
-rsgraph = { path = "../rsGraph" }   # path to a local checkout
+rsgraph-lite = "1.0"      # used in code as `rsgraph`
 ```
 
 ```rust
